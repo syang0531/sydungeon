@@ -1,5 +1,11 @@
 # SY Dungeon 배포 가이드 (CurseForge)
 
+> **2026-12-24: 이 저장소는 더 이상 CurseForge에 올리지 않는다.** SY Dungeon은 SY World Core
+> (`syang0531/syworks`의 `modules/sydungeon`)로 옮겨졌고, 여기서 쓰던 CurseForge 프로젝트 `1703811`은
+> **Metamorphica가 이어 쓴다** (`syang0531/metamorphica`의 `PUBLISHING.md`). 그래서 `gradle.properties`의
+> `curseforge_project_id`를 `000000`으로 되돌리고 `release.yml`에서 업로드 단계를 뺐다 — 여기서 태그를 밀면
+> GitHub Release만 생긴다. 아래는 따로 배포하던 때의 기록이다.
+
 **한 번만 준비(A)** 해두면 이후에는 **태그만 push하면 자동 배포(B)** 됩니다.
 
 버전 정보: Minecraft **26.2** / NeoForge **26.2.0.88** / **Java 25**.

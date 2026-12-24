@@ -2,7 +2,10 @@
 
 마인크래프트 자바 에디션 모드. **손으로 지은 조각을 직소가 이어 붙여, 매번 다른 던전을 만든다.**
 
-Minecraft **26.2** / **NeoForge 26.2.0.88** 모드 · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sydungeon) · MIT
+Minecraft **26.2** / **NeoForge 26.2.0.88** 모드 · MIT
+
+> **SY Dungeon은 [SY World Core](https://www.curseforge.com/minecraft/mc-mods/syworldcore)로 옮겨졌다** (2026-12-24).
+> 지금 배포되는 것은 그쪽이고, 이 저장소는 1.0.0까지의 기록이다. 예전 CurseForge 프로젝트는 다른 모드(Metamorphica)가 이어 쓴다.
 
 ## 무엇이 나오나
 
