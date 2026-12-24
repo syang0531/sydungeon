@@ -1,6 +1,8 @@
 name: Release
 
-# Push a version tag (e.g. v0.1.0) to build the mod and publish it to CurseForge.
+# Push a version tag (e.g. v0.1.0) to build the mod and attach the jar to a GitHub Release.
+# Nothing is uploaded to CurseForge: SY Dungeon ships inside SY World Core (syang0531/syworks),
+# and its old CurseForge project (1703811) now belongs to Metamorphica.
 #   git tag v0.1.0
 #   git push origin v0.1.0
 on:
@@ -55,14 +57,6 @@ jobs:
             echo "$BODY"
             echo "CHANGELOG_EOF"
           } >> "$GITHUB_OUTPUT"
-
-      - name: Publish to CurseForge
-        env:
-          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
-          CHANGELOG: ${{ steps.changelog.outputs.body }}
-          RELEASE_TYPE: release
-        # CurseForgeGradle is not configuration-cache compatible, so disable it for this task only.
-        run: ./gradlew publishCurseForge -Pmod_version=${{ steps.version.outputs.version }} --no-configuration-cache
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v3
